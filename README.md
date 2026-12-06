@@ -166,12 +166,8 @@ make this work:
 
 ## Reading the data
 
-```python
-import pyarrow.parquet as pq
-
-orders = pq.read_table("data/orders.parquet")
-print(orders.schema)
-print(orders.group_by("status").aggregate([("order_id", "count")]))
+```
+uv run python -c "import pyarrow.parquet as pq; t = pq.read_table('data/orders.parquet'); print(t.slice(0, 5))"
 ```
 
 Output with the default settings:
