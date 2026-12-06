@@ -4,6 +4,8 @@ Generate fake store data (customers, products, and orders) with [Faker](https://
 
 The tables are written as Parquet files with Iceberg-friendly schemas. The same seed always produces the same files.
 
+Clone or fork this repository to use.
+
 ## Project layout
 
 ```text
